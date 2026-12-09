@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy — FaPost</title>
+<meta name="description" content="What fapost.in and the Lure tool collect, and what they do not.">
+<link rel="canonical" href="https://fapost.in/privacy">
+<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/assets/favicon.png" type="image/png">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,700&display=swap">
+<style>
+  /* The application's palette (Warm Minimal); see index.html. */
+  :root{color-scheme:light dark;--bg:#f7f6f4;--fg:#1c1917;--fg-2:#57534e;--brand:#5a6e58}
+  @media (prefers-color-scheme:dark){:root{--bg:#161412;--fg:#f2efeb;--fg-2:#a8a29e;--brand:#8fa68c}}
+  body{margin:0;background:var(--bg);color:var(--fg);font-family:"DM Sans",system-ui,sans-serif;
+       line-height:1.6;padding:3rem 1.5rem}
+  main{max-width:40rem;margin:0 auto}
+  h1{font-size:clamp(2rem,6vw,2.6rem);letter-spacing:-.03em;margin:0 0 .4rem}
+  h2{font-size:1.25rem;letter-spacing:-.01em;margin:2.2rem 0 .6rem}
+  p,li{color:var(--fg-2)}
+  .updated{margin:0 0 2rem}
+  a{color:var(--brand);text-decoration:none;font-weight:500}
+  a:hover{text-decoration:underline}
+  code{font-size:.95em}
+</style>
+</head>
+<body>
+<main>
+  <p><a href="/">← fapost.in</a></p>
+  <h1>Privacy</h1>
+  <p class="updated">Last updated: 9 December 2026</p>
+
+  <h2>This website</h2>
+  <p>fapost.in is a static site. It sets no cookies, runs no analytics and has no forms.
+     Fonts load from Google Fonts. Cloudflare, which serves the site, keeps standard request
+     logs (IP address, browser, page requested) under
+     <a href="https://www.cloudflare.com/privacypolicy/">its own policy</a>.</p>
+
+  <h2>Lure</h2>
+  <p><a href="https://github.com/fapost-lab/lure">Lure</a> is an open-source tool that runs
+     on your own computer and helps you track how changes to your website affect search
+     traffic. When you connect it to Google Search Console it asks Google for:</p>
+  <ul>
+    <li><code>webmasters.readonly</code> — read-only access to your Search Console data:
+        clicks, impressions, positions and indexing status of sites you own;</li>
+    <li>your e-mail address — to tell your Google accounts apart.</li>
+  </ul>
+  <p>Lure cannot change anything in Search Console. The sign-in tokens are stored only on
+     your computer, in <code>~/.lure/</code>, readable by your user account alone. The data
+     Lure pulls is written to files in a folder you choose. Nothing is sent to FaPost or to
+     anyone else, and nothing is sold or shared.</p>
+  <p>Lure's use of information received from Google APIs adheres to the
+     <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API
+     Services User Data Policy</a>, including the Limited Use requirements.</p>
+  <p>To disconnect, remove Lure at
+     <a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a>
+     and delete the <code>~/.lure/</code> folder.</p>
+
+  <h2>Contact</h2>
+  <p>Questions about this policy: open an issue at
+     <a href="https://github.com/fapost-lab/lure/issues">github.com/fapost-lab/lure</a>.</p>
+</main>
+</body>
+</html>
