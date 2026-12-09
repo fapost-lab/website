@@ -1,8 +1,7 @@
 {
-  // The site is static. The Worker exists for two redirects (/signup, /solutions) and for the
-  // blog, which it hands to the `blog` Worker (repository fapost-lab/blog); every
-  // other request goes to the assets binding, which serves public/ from the edge
-  // without running this script.
+  // The site is static. The Worker exists for redirects (www, /signup, /solutions) and for
+  // the blog, which it hands to the `blog` Worker (repository fapost-lab/blog); every
+  // other request goes on to the assets binding, which serves public/.
   //
   // The name must match the Worker the custom domain is attached to; Cloudflare
   // named it after the repository when the project was created.
@@ -14,11 +13,11 @@
     "directory": "./public",
     "binding": "ASSETS",
     "not_found_handling": "404-page",
-    // Paths the script answers. Without this list a browser navigation that matches
-    // no file is answered with the 404 page before the script runs, so /signup and
-    // /blog would work for curl and fail in a browser. A path handled in
-    // src/index.js must be listed here.
-    "run_worker_first": ["/signup", "/solutions", "/blog", "/blog/*"]
+    // The script runs before the assets for every request: the www -> fapost.in
+    // redirect depends on the host, and a path list cannot match a host. Without it a
+    // browser navigation that matches no file is answered with the 404 page before
+    // the script runs, so /signup and /blog would work for curl and fail in a browser.
+    "run_worker_first": true
   },
   // The blog is its own Worker with no public route; fapost.in/blog reaches it only
   // through this binding. The `blog` Worker must exist before this one deploys.
@@ -31,6 +30,7 @@
     { "pattern": "fapost.in", "custom_domain": true },
     { "pattern": "www.fapost.in", "custom_domain": true }
   ],
-  "workers_dev": true,
+  // No *.workers.dev copy of the site: it would be a second, indexable host.
+  "workers_dev": false,
   "observability": { "enabled": true }
 }
