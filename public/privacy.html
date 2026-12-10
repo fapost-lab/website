@@ -82,7 +82,7 @@
           workspace, records of refused actions at a plan limit</td>
           <td>Security, abuse prevention, support and proving what happened</td>
           <td>Legitimate interest</td></tr>
-      <tr><td>Error reports sent to Sentry: the technical details of a failure (software
+      <tr><td>Error reports kept in our own error tracker (GlitchTip, on our servers at Hetzner in Germany): the technical details of a failure (software
           version, the request that failed, limited context)</td>
           <td>To find and fix faults</td>
           <td>Legitimate interest</td></tr>
@@ -115,7 +115,7 @@
     <li>Usage records (the counts that enforce plan limits) are kept for 62 days and monthly
         usage counters for 24 months. The audit log of a workspace is kept for 365 days unless the
         platform setting is changed; records of refused actions at a plan limit for 90 days.</li>
-    <li>Server logs are kept for 14 days. Error reports in Sentry are kept for up to 90 days.</li>
+    <li>Server logs are kept for 14 days. Error reports in our error tracker are kept for up to 90 days.</li>
     <li>Backups are encrypted and kept as 14 daily, 8 weekly and 6 monthly snapshots, so data you
         deleted can remain in them for up to about six months. They are used only to restore the
         service after a disaster, and are not used to look into your data.</li>
@@ -134,7 +134,7 @@
 
   <h3>Who receives data</h3>
   <p>Our <a href="/subprocessors">sub-processors</a>: Cloudflare (network and DNS), Resend
-     (service mail), Sentry (error reports), Paddle (payments), Hetzner (hosting and backups, Germany). We also pass data on when the law requires it.</p>
+     (service mail), Paddle (payments), Hetzner (hosting and backups, Germany). We also pass data on when the law requires it.</p>
 
   <h3>Transfers outside the EU and the EEA</h3>
   <p>We are in Ukraine, which does not have an EU adequacy decision, and some of our
