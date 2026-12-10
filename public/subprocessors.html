@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sub-processors — FaPost</title>
+<meta name="description" content="The providers FaPost Cloud uses to process data, where they are, and the basis for any transfer outside the EU.">
+<link rel="canonical" href="https://fapost.in/subprocessors">
+<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/assets/favicon.png" type="image/png">
+<link rel="preload" href="/assets/fonts/dm-sans-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/fonts/fonts.css">
+<link rel="stylesheet" href="/assets/legal.css">
+</head>
+<body>
+<main>
+  <p><a href="/">← fapost.in</a></p>
+  <h1>Sub-processors</h1>
+  <p class="updated">Last updated: 10 December 2026</p>
+
+  <p>FaPost Cloud uses the sub-processors below to provide the service. They are engaged by us
+     as the processor of our customers' data under the <a href="/dpa">Data Processing
+     Agreement</a>, and for the platform's own data under the <a href="/privacy">Privacy
+     Policy</a>. Where a transfer is outside the EU and the EEA and no adequacy decision
+     applies, it relies on the Standard Contractual Clauses (SCCs), together with the
+     supplementary measures the provider offers; some providers are also certified under the
+     EU-US Data Privacy Framework.</p>
+  <div class="table-wrap">
+  <table>
+    <thead><tr><th>Name</th><th>Purpose</th><th>Data</th><th>Location</th><th>Transfer basis</th></tr></thead>
+    <tbody>
+      <tr><td>Hetzner Online GmbH</td>
+          <td>Hosting of the production server; storage of encrypted backups (a Storage Box)</td>
+          <td>All data of the service, including workspace content; backups hold it for up to about six months after deletion</td>
+          <td>Germany (EU)</td>
+          <td>None needed: inside the EU</td></tr>
+      <tr><td>Cloudflare, Inc.</td>
+          <td>CDN, DNS and proxy in front of the service; Web Analytics of the website</td>
+          <td>Traffic to the service, including IP addresses and the content of requests in transit</td>
+          <td>Global network; the provider is in the United States</td>
+          <td>SCCs; EU-US Data Privacy Framework</td></tr>
+      <tr><td>Resend, Inc.</td>
+          <td>Sending of transactional email (confirmation links, trial, usage and deletion notices)</td>
+          <td>Recipient email address and name, the text of the message</td>
+          <td>United States</td>
+          <td>SCCs</td></tr>
+      <tr><td>Functional Software, Inc. (Sentry)</td>
+          <td>Error reporting</td>
+          <td>Technical details of failures, limited request context</td>
+          <td>Region set when the account was created (see <a href="https://sentry.io/legal/dpa/">Sentry's DPA</a>)</td>
+          <td>SCCs</td></tr>
+      <tr><td>Paddle.com Market Ltd (Paddle)</td>
+          <td>Payments, when online payment is available; merchant of record for orders (it is the seller, not only a processor)</td>
+          <td>Name, email, billing details and payment data of the buyer</td>
+          <td>United Kingdom, with processing in the EU and the United States</td>
+          <td>Paddle acts as an independent controller under <a href="https://www.paddle.com/legal/privacy">its own notice</a>; EU adequacy decision for the United Kingdom, SCCs for other transfers</td></tr>
+      <tr><td>Channel providers the customer connects: Telegram, WhatsApp (Meta), Slack, Viber and others</td>
+          <td>Delivery of messages over the channel the customer chose</td>
+          <td>Messages and identifiers of the people who write to the customer, as the channel requires</td>
+          <td>Depends on the provider</td>
+          <td>Engaged by the customer's own configuration, under the customer's agreement with the provider; not our sub-processors</td></tr>
+    </tbody>
+  </table>
+  </div>
+  <h2>Changes</h2>
+  <p>We tell workspace administrators by email at least 30 days before we add or replace a
+     sub-processor that handles customer data. A customer may object on reasonable data
+     protection grounds within that time; see section 6 of the <a href="/dpa#subprocessors">DPA</a>.
+     Questions: <a href="mailto:team@fapost.in">team@fapost.in</a>.</p>
+
+  <nav class="legal-nav" aria-label="Legal"><a href="/privacy">Privacy</a><a href="/terms">Terms</a><a href="/refund">Refunds</a><a href="/dpa">DPA</a><a href="/subprocessors" aria-current="page">Sub-processors</a></nav>
+</main>
+</body>
+</html>
