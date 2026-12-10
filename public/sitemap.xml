@@ -1,9 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://fapost.in/</loc><lastmod>2026-12-11</lastmod><priority>1.0</priority></url>
-  <url><loc>https://fapost.in/privacy</loc><lastmod>2026-12-11</lastmod><priority>0.2</priority></url>
-  <url><loc>https://fapost.in/terms</loc><lastmod>2026-12-11</lastmod><priority>0.2</priority></url>
-  <url><loc>https://fapost.in/refund</loc><lastmod>2026-12-11</lastmod><priority>0.2</priority></url>
-  <url><loc>https://fapost.in/dpa</loc><lastmod>2026-12-11</lastmod><priority>0.2</priority></url>
-  <url><loc>https://fapost.in/subprocessors</loc><lastmod>2026-12-11</lastmod><priority>0.2</priority></url>
+  <url><loc>https://fapost.in/</loc><lastmod>2026-12-10</lastmod><priority>1.0</priority></url>
+  <url><loc>https://fapost.in/privacy</loc><lastmod>2026-12-10</lastmod><priority>0.2</priority></url>
+  <url><loc>https://fapost.in/terms</loc><lastmod>2026-12-10</lastmod><priority>0.2</priority></url>
+  <url><loc>https://fapost.in/refund</loc><lastmod>2026-12-10</lastmod><priority>0.2</priority></url>
+  <url><loc>https://fapost.in/dpa</loc><lastmod>2026-12-10</lastmod><priority>0.2</priority></url>
+  <url><loc>https://fapost.in/subprocessors</loc><lastmod>2026-12-10</lastmod><priority>0.2</priority></url>
 </urlset>
