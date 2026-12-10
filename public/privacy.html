@@ -4,45 +4,157 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Privacy — FaPost</title>
-<meta name="description" content="What fapost.in and the Lure tool collect, and what they do not.">
+<meta name="description" content="What fapost.in, FaPost Cloud and the Lure tool collect, why, for how long, and your rights.">
 <link rel="canonical" href="https://fapost.in/privacy">
 <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
 <link rel="icon" href="/assets/favicon.png" type="image/png">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,700&display=swap">
-<style>
-  /* The application's palette (Warm Minimal); see index.html. */
-  :root{color-scheme:light dark;--bg:#f7f6f4;--fg:#1c1917;--fg-2:#57534e;--brand:#5a6e58}
-  @media (prefers-color-scheme:dark){:root{--bg:#161412;--fg:#f2efeb;--fg-2:#a8a29e;--brand:#8fa68c}}
-  body{margin:0;background:var(--bg);color:var(--fg);font-family:"DM Sans",system-ui,sans-serif;
-       line-height:1.6;padding:3rem 1.5rem}
-  main{max-width:40rem;margin:0 auto}
-  h1{font-size:clamp(2rem,6vw,2.6rem);letter-spacing:-.03em;margin:0 0 .4rem}
-  h2{font-size:1.25rem;letter-spacing:-.01em;margin:2.2rem 0 .6rem}
-  p,li{color:var(--fg-2)}
-  .updated{margin:0 0 2rem}
-  a{color:var(--brand);text-decoration:none;font-weight:500}
-  a:hover{text-decoration:underline}
-  code{font-size:.95em}
-</style>
+<link rel="preload" href="/assets/fonts/dm-sans-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/fonts/fonts.css">
+<link rel="stylesheet" href="/assets/legal.css">
 </head>
 <body>
 <main>
   <p><a href="/">← fapost.in</a></p>
   <h1>Privacy</h1>
-  <p class="updated">Last updated: 9 December 2026 (analytics added)</p>
+  <p class="updated">Last updated: 10 December 2026</p>
 
-  <h2>This website</h2>
-  <p>fapost.in is a static site. It sets no cookies and has no forms. Fonts load from
-     Google Fonts. Cloudflare, which serves the site, keeps standard request logs (IP address,
-     browser, page requested) under
-     <a href="https://www.cloudflare.com/privacypolicy/">its own policy</a>.</p>
+  <p>This page covers three things: the <a href="#website">website</a> fapost.in, the managed
+     service <a href="#cloud">FaPost Cloud</a> (app.fapost.in and the workspaces under it), and
+     the <a href="#lure">Lure</a> tool.</p>
+
+  <h2 id="website">This website</h2>
+  <p>fapost.in is a static site. It sets no cookies and has no forms. Its fonts are served from
+     the site itself, so your browser makes no request to Google or any other font service.
+     Cloudflare, which serves the site, keeps standard request logs (IP address, browser, page
+     requested) under <a href="https://www.cloudflare.com/privacypolicy/">its own policy</a>.</p>
   <p>We count visits with
      <a href="https://www.cloudflare.com/web-analytics/">Cloudflare Web Analytics</a>: pages
      viewed, referrer, country, device type and page load speed. It uses no cookies or local
      storage and does not identify or follow you between sites, so there is nothing to
      consent to.</p>
 
-  <h2>Lure</h2>
+  <h2 id="cloud">FaPost Cloud</h2>
+  <p>FaPost Cloud is the managed service at app.fapost.in, where each customer gets a workspace
+     on its own address (<code>name.fapost.in</code>). This section is about the data the
+     platform keeps for itself. What a customer puts into its workspace (contacts, messages,
+     flows) is the customer's data: for it we act as a processor, under the
+     <a href="/dpa">Data Processing Agreement</a>.</p>
+
+  <h3>Who is responsible</h3>
+  <p>The controller is Oleksandr Vasylovych Zinchenko, a sole proprietor (FOP) registered in
+     Ukraine, 8a Zooparkova Street, Odesa, Ukraine. Contact: <a href="mailto:team@fapost.in">team@fapost.in</a>.
+     We are the controller of the website data above and of the platform's own data described
+     below, and the processor of workspace content.</p>
+
+  <h3>What we keep, why, and on what basis</h3>
+  <div class="table-wrap">
+  <table>
+    <thead><tr><th>Data</th><th>Why</th><th>Legal basis (GDPR Art. 6)</th></tr></thead>
+    <tbody>
+      <tr><td>Signup records: email address, name, chosen workspace address, the time and
+          status of the signup; a password hash until the signup is finished. Your network
+          address is not part of the record: it is used only briefly, in the counters that limit
+          how many signups one address can start, and expires with them.</td>
+          <td>To confirm the address, create the workspace and keep one person from creating
+              workspaces in bulk</td>
+          <td>Contract (steps taken at your request before signing up); legitimate interest in
+              preventing abuse</td></tr>
+      <tr><td>Account data of a workspace's administrators and staff: email, name, password hash,
+          role, sign-in records</td>
+          <td>To sign you in and run the service</td>
+          <td>Contract</td></tr>
+      <tr><td>Subscription state: plan, trial and paid-until dates, add-ons, usage counters, the
+          contact email, the history of changes</td>
+          <td>To give and limit access to the service, to warn you before a trial or a paid term
+              ends, and before a workspace is deleted</td>
+          <td>Contract; legitimate interest in running the service</td></tr>
+      <tr><td>Payment data: when online payment is available, card and invoice details are held by
+          Paddle, our merchant of record, and we receive the subscription status and the
+          identifiers of an order, not your card number. Until then payments are arranged with us
+          directly.</td>
+          <td>To charge, collect VAT, invoice and refund</td>
+          <td>Contract; legal obligation (accounting and tax records)</td></tr>
+      <tr><td>Service mail we send you: confirmation links, trial and deletion warnings, usage
+          warnings</td>
+          <td>To operate the service</td>
+          <td>Contract</td></tr>
+      <tr><td>Logs: server and application logs, an audit log of administrative actions in a
+          workspace, records of refused actions at a plan limit</td>
+          <td>Security, abuse prevention, support and proving what happened</td>
+          <td>Legitimate interest</td></tr>
+      <tr><td>Error reports sent to Sentry: the technical details of a failure (software
+          version, the request that failed, limited context)</td>
+          <td>To find and fix faults</td>
+          <td>Legitimate interest</td></tr>
+      <tr><td>Messages you send to team@fapost.in</td>
+          <td>To answer you</td>
+          <td>Legitimate interest; contract where it concerns your account</td></tr>
+    </tbody>
+  </table>
+  </div>
+  <p>We do not sell personal data and do not use it for advertising or profiling.</p>
+
+  <h3>How long we keep it</h3>
+  <ul>
+    <li>The link to confirm a signup works for 24 hours. A signup that is not confirmed expires
+        and its address is released. A signup whose workspace could not be created is closed after
+        about a week; its password hash is erased when it ends.</li>
+    <li>Signup records (email, name, workspace address, status) are kept while the workspace
+        exists and afterwards as a record of the signup, until we delete them; you can ask us to
+        delete yours at any time.</li>
+    <li>Account, subscription and workspace data is kept as long as the workspace exists. A
+        workspace that stops (the trial ends, or the paid term and its grace period run out) is
+        kept read-only for the retention period of its plan, then deleted, unless the plan keeps
+        stopped workspaces. We warn the subscription's contact email before deleting, and not
+        sooner than seven days after the warning (or the retention period, if it is shorter). The
+        retention period is set per plan and shown to you when you choose it. The workspace's
+        owner can also delete it at any time.</li>
+    <li>When a workspace is deleted, the platform erases its own records about it: the
+        subscription and its history, add-ons, usage, support entries and tenant events. The
+        signup record stays, without the link to the deleted workspace.</li>
+    <li>Usage records (the counts that enforce plan limits) are kept for 62 days and monthly
+        usage counters for 24 months. The audit log of a workspace is kept for 365 days unless the
+        platform setting is changed; records of refused actions at a plan limit for 90 days.</li>
+    <li>Server logs are kept for 14 days. Error reports in Sentry are kept for up to 90 days.</li>
+    <li>Backups are encrypted and kept as 14 daily, 8 weekly and 6 monthly snapshots, so data you
+        deleted can remain in them for up to about six months. They are used only to restore the
+        service after a disaster, and are not used to look into your data.</li>
+    <li>Paddle keeps transaction records as long as the law requires it to.</li>
+  </ul>
+
+  <h3>Cookies</h3>
+  <p>The app hosts (app.fapost.in and workspace addresses) set only strictly necessary cookies:
+     a session cookie, which keeps you signed in, and a CSRF cookie (<code>XSRF-TOKEN</code>),
+     which protects forms against forged requests. If you tick "remember me" when signing in, a
+     persistent sign-in cookie (<code>remember_*</code>) is set too, at your request and only
+     then. They are not used for tracking, so there is
+     no cookie banner. The operator session cookie of the platform's own staff stays on
+     app.fapost.in and is not shared with workspace addresses. If we ever add analytics or
+     other cookies to the app, we will update this page and ask first where the law requires it.</p>
+
+  <h3>Who receives data</h3>
+  <p>Our <a href="/subprocessors">sub-processors</a>: Cloudflare (network and DNS), Resend
+     (service mail), Sentry (error reports), Paddle (payments), Hetzner (hosting and backups, Germany). We also pass data on when the law requires it.</p>
+
+  <h3>Transfers outside the EU and the EEA</h3>
+  <p>We are in Ukraine, which does not have an EU adequacy decision, and some of our
+     sub-processors are in the United States. Where personal data is transferred to a country
+     without an adequacy decision and no other safeguard applies, the transfer relies on the
+     European Commission's Standard Contractual Clauses (and, for the United Kingdom, the UK
+     addendum). The <a href="/subprocessors">sub-processor list</a> names the basis for each
+     one. You can ask us for a copy of the clauses at team@fapost.in.</p>
+
+  <h3>Your rights</h3>
+  <p>You can ask us for access to your data, to correct it, to erase it, to restrict its
+     processing, to receive it in a machine-readable form, and you can object to processing
+     based on legitimate interest. On request we send you a workspace's data in a machine-readable form (JSON or
+     CSV) within 30 days, before deletion too. Write to <a href="mailto:team@fapost.in">team@fapost.in</a>; we answer
+     within one month. If you think we handle your data unlawfully, you can complain to the
+     supervisory authority of the country where you live or work, or, in Ukraine, to the
+     Ukrainian Parliament Commissioner for Human Rights. If your data is in a workspace of one of
+     our customers, ask that customer first: it decides what is stored there.</p>
+
+  <h2 id="lure">Lure</h2>
   <p><a href="https://github.com/fapost-lab/lure">Lure</a> is an open-source tool that runs
      on your own computer and helps you track how changes to your website affect search
      traffic. When you connect it to Google Search Console it asks Google for:</p>
@@ -63,8 +175,13 @@
      and delete the <code>~/.lure/</code> folder.</p>
 
   <h2>Contact</h2>
-  <p>Questions about this policy: open an issue at
+  <p>Questions about this policy or your data: <a href="mailto:team@fapost.in">team@fapost.in</a>.
+     Questions about Lure can also go to
      <a href="https://github.com/fapost-lab/lure/issues">github.com/fapost-lab/lure</a>.</p>
+  <p>We may change this policy; the date above shows the latest version, and we will tell
+     workspace administrators by email about a material change.</p>
+
+  <nav class="legal-nav" aria-label="Legal"><a href="/privacy" aria-current="page">Privacy</a><a href="/terms">Terms</a><a href="/refund">Refunds</a><a href="/dpa">DPA</a><a href="/subprocessors">Sub-processors</a></nav>
 </main>
 </body>
 </html>

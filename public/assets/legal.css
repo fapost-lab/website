@@ -1,0 +1,19 @@
+/* Shared by the legal pages (privacy, terms, refund, dpa, subprocessors). */
+:root{color-scheme:light dark;--bg:#f7f6f4;--fg:#1c1917;--fg-2:#57534e;--brand:#5a6e58;--line:#e7e5e4}
+@media (prefers-color-scheme:dark){:root{--bg:#161412;--fg:#f2efeb;--fg-2:#a8a29e;--brand:#8fa68c;--line:#2e2a27}}
+body{margin:0;background:var(--bg);color:var(--fg);font-family:"DM Sans",system-ui,sans-serif;
+     line-height:1.6;padding:3rem 1.5rem}
+main{max-width:40rem;margin:0 auto}
+h1{font-size:clamp(2rem,6vw,2.6rem);letter-spacing:-.03em;margin:0 0 .4rem}
+h2{font-size:1.25rem;letter-spacing:-.01em;margin:2.2rem 0 .6rem}
+h3{font-size:1.05rem;margin:1.6rem 0 .4rem}
+p,li,td,th{color:var(--fg-2)}
+.updated{margin:0 0 2rem}
+a{color:var(--brand);text-decoration:none;font-weight:500}
+a:hover{text-decoration:underline}
+code{font-family:"Victor Mono",ui-monospace,Menlo,monospace;font-size:.9em}
+.table-wrap{overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-size:.92rem;margin:1rem 0}
+th,td{border:1px solid var(--line);padding:.5rem .6rem;text-align:left;vertical-align:top}
+th{color:var(--fg)}
+.legal-nav{margin-top:3rem;padding-top:1.2rem;border-top:1px solid var(--line);display:flex;flex-wrap:wrap;gap:.4rem 1.2rem;font-size:.92rem}

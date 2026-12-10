@@ -3,8 +3,10 @@
 The website for [FaPost](https://github.com/fapost-lab/core) — an open-source platform for
 building conversational assistants and automating multichannel communication.
 
-A single static page. No build step, no dependencies: `index.html` carries its own styles, and
-the only external request is Google Fonts.
+A static site. No build step, no dependencies: `index.html` carries its own styles, and the
+fonts are self-hosted in `public/assets/fonts` (SIL OFL, see `OFL.txt`), so the page makes no
+third-party request except Cloudflare Web Analytics. The legal pages (privacy, terms, refund,
+dpa, subprocessors) share `public/assets/legal.css`.
 
 ## Layout
 
